@@ -44,7 +44,7 @@
   function ready(f) { if (document.readyState !== "loading") f(); else document.addEventListener("DOMContentLoaded", f); }
   ready(function () {
     if (k.note) {
-      var lead = document.querySelector(".intro .schedule") || document.querySelector(".intro h1");
+      var lead = document.querySelector(".intro .schedule");      /* the front page only */
       if (lead && !document.getElementById("season-note")) {
         var p = document.createElement("p");
         p.id = "season-note";
@@ -57,7 +57,8 @@
     sky.id = "season-sky";
     sky.setAttribute("aria-hidden", "true");
     var still = /[?&]still=1/.test(location.search);       /* for a picture of the look: shapes spread out, not moving */
-    for (var i = 0; i < k.n; i++) {
+    var count = window.innerWidth < 600 ? Math.ceil(k.n / 2) : k.n;      /* fewer on a phone */
+    for (var i = 0; i < count; i++) {
       var e = document.createElement("i"), r = Math.random;
       e.className = "s-" + k.shape;
       e.style.left = (r() * 100).toFixed(1) + "vw";

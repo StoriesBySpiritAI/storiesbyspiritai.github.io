@@ -6,6 +6,10 @@
  "amazon": "https://music.amazon.com/podcasts/45718d59-6934-49c5-9261-0bcc53e81bb3",
  "books": [
   {
+   "name": "Read the tales",
+   "url": "https://storiesbyspiritai.github.io/tales/"
+  },
+  {
    "name": "Free pages to print",
    "url": "https://storiesbyspiritai.github.io/free.html"
   }

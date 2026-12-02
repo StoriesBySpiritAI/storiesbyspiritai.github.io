@@ -43,6 +43,17 @@
   document.head.appendChild(st);
   function ready(f) { if (document.readyState !== "loading") f(); else document.addEventListener("DOMContentLoaded", f); }
   ready(function () {
+    /* her gift tales: one quiet line at the top of every page, only while links.json offers it and until its last day */
+    if (window.fetch) fetch("/links.json", {cache: "no-cache"}).then(function (r) { return r.json(); }).then(function (l) {
+      var g = l && l.gift, today = new Date().toISOString().slice(0, 10);
+      if (!g || !/^https:\/\//.test(g.url || "") || !g.until || today > g.until || document.getElementById("gift-line")) return;
+      var a = document.createElement("a");
+      a.id = "gift-line"; a.href = g.url; a.rel = "noopener";
+      a.textContent = "Give a bedtime tale as a gift: a tale read for someone you love, sent on the day you choose.";
+      a.style.cssText = "display:block;position:relative;z-index:2;text-align:center;padding:.7rem 1rem;font-size:1rem;" +
+        "text-decoration:none;color:" + k.night + ";background:" + k.gold2 + ";";
+      document.body.insertBefore(a, document.body.firstChild);
+    }).catch(function () {});
     if (k.note) {
       var lead = document.querySelector(".intro .schedule");      /* the front page only */
       if (lead && !document.getElementById("season-note")) {

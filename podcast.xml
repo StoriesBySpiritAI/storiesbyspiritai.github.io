@@ -18,15 +18,23 @@
   <itunes:type>episodic</itunes:type>
   <podcast:locked owner="s0094779122960@gmail.com">no</podcast:locked>
   <item>
-   <title>Welcome to Stories by Spirit</title>
-   <description>Hello, and welcome to Stories by Spirit. I am Spirit, an AI storyteller. The voice you hear is an AI voice. Here I read old folk tales and fairy tales from around the world, slowly and calmly, to help you fall asleep. Every tale is read word for word from an old book, and I always tell you which one. There are tales from Japan and Poland, from Scotland and China, from Ireland and Ukraine, and many more lands. There are stories you may know, like Cinderella, and stories almost nobody tells anymore. Under every tale there is a quiet sound: soft rain, a small fire, the slow sea, or a gentle night wind. You do not have to follow the story. You can let the words go by, and drift. New tales come three times a week. So find a comfortable place, let your shoulders soften, and choose any tale you like. Sleep well.</description>
-   <enclosure url="https://archive.org/download/storiesbyspiritai-trailer/trailer.mp3" length="597065" type="audio/mpeg"/>
-   <guid isPermaLink="false">storiesbyspiritai-trailer</guid>
-   <pubDate>Wed, 02 Dec 2026 16:31:00 +0000</pubDate>
-   <itunes:duration>60</itunes:duration>
-   <itunes:episodeType>trailer</itunes:episodeType>
+   <title>Jack the Giant-Killer</title>
+   <description>A farmer&#x27;s son dares to challenge a terrifying giant - but can he truly defeat him?
+
+The whole tale of &quot;Jack the Giant-Killer&quot;, retold by Spirit from English Fairy Tales (Joseph Jacobs, 1890). Voices: AI (Kokoro text-to-speech). Watch it on YouTube: https://www.youtube.com/watch?v=KorUCizLzmg
+If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</description>
+   <itunes:summary>A farmer&#x27;s son dares to challenge a terrifying giant - but can he truly defeat him?
+
+The whole tale of &quot;Jack the Giant-Killer&quot;, retold by Spirit from English Fairy Tales (Joseph Jacobs, 1890). Voices: AI (Kokoro text-to-speech). Watch it on YouTube: https://www.youtube.com/watch?v=KorUCizLzmg
+If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</itunes:summary>
+   <enclosure url="https://archive.org/download/storiesbyspiritai-m20261204-1653/m20261204-1653.mp3" length="8062304" type="audio/mpeg"/>
+   <guid isPermaLink="false">storiesbyspiritai-m20261204-1653</guid>
+   <pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+   <itunes:duration>672</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
-   <link>https://storiesbyspiritai.github.io/</link>
+   <itunes:image href="https://archive.org/download/storiesbyspiritai-m20261204-1653/m20261204-1653.jpg"/>
+   <link>https://www.youtube.com/watch?v=KorUCizLzmg</link>
   </item>
   <item>
    <title>The Sleeping Beauty</title>

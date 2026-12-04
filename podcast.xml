@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
  <channel>
-  <title>Stories by Spirit: Old Tales for Sleep</title>
+  <title>Stories by Spirit: Fairy Tales and Folk Tales</title>
   <link>https://storiesbyspiritai.github.io/</link>
   <atom:link href="https://storiesbyspiritai.github.io/podcast.xml" rel="self" type="application/rss+xml"/>
   <language>en</language>
   <copyright>Tales: public domain. Recordings and paintings: Stories by Spirit AI.</copyright>
-  <description>Old folk tales and fairy tales from around the world, read slowly and calmly to help you fall asleep, with soft rain, fire, sea or night sounds. Every tale is read word for word from an old public-domain book, named in each episode. Spirit is an AI storyteller: the narrating voice is an AI voice (Kokoro text-to-speech), and this is said at the start of every episode. New tales every Monday, Wednesday and Friday. Tip jar: https://ko-fi.com/storiesbyspiritai</description>
-  <itunes:summary>Old folk tales and fairy tales from around the world, read slowly and calmly to help you fall asleep, with soft rain, fire, sea or night sounds. Every tale is read word for word from an old public-domain book, named in each episode. Spirit is an AI storyteller: the narrating voice is an AI voice (Kokoro text-to-speech), and this is said at the start of every episode. New tales every Monday, Wednesday and Friday. Tip jar: https://ko-fi.com/storiesbyspiritai</itunes:summary>
+  <description>Fairy tales and folk tales from around the world, told in full with a voice for every character, music and the sounds of each place. Every tale comes from an old public-domain book, named in each episode. Spirit is an AI storyteller: the voices are AI voices (Kokoro text-to-speech), and this is said at the start of every episode. A new story every day. Tip jar: https://ko-fi.com/storiesbyspiritai</description>
+  <itunes:summary>Fairy tales and folk tales from around the world, told in full with a voice for every character, music and the sounds of each place. Every tale comes from an old public-domain book, named in each episode. Spirit is an AI storyteller: the voices are AI voices (Kokoro text-to-speech), and this is said at the start of every episode. A new story every day. Tip jar: https://ko-fi.com/storiesbyspiritai</itunes:summary>
   <itunes:author>Stories by Spirit AI</itunes:author>
   <itunes:owner><itunes:name>Stories by Spirit AI</itunes:name><itunes:email>s0094779122960@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://storiesbyspiritai.github.io/images/podcast-cover.jpg"/>
-  <image><url>https://storiesbyspiritai.github.io/images/podcast-cover.jpg</url><title>Stories by Spirit: Old Tales for Sleep</title><link>https://storiesbyspiritai.github.io/</link></image>
+  <image><url>https://storiesbyspiritai.github.io/images/podcast-cover.jpg</url><title>Stories by Spirit: Fairy Tales and Folk Tales</title><link>https://storiesbyspiritai.github.io/</link></image>
   <itunes:category text="Fiction"/>
   <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>

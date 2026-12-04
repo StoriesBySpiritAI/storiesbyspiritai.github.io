@@ -3,12 +3,14 @@
   "title": "Jack and the Beanstalk",
   "video_id": "fGdqaLJs8ew",
   "url": "https://www.youtube.com/watch?v=fGdqaLJs8ew",
-  "date": "2026-12-04"
+  "date": "2026-12-04",
+  "full": false
  },
  {
   "title": "Hansel and Gretel",
   "video_id": "ZZkagZYppDo",
   "url": "https://www.youtube.com/watch?v=ZZkagZYppDo",
-  "date": "2026-12-03"
+  "date": "2026-12-03",
+  "full": false
  }
 ]

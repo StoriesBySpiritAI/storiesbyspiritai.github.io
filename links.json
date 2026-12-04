@@ -3,15 +3,5 @@
  "podcast_feed": "https://storiesbyspiritai.github.io/podcast.xml",
  "spotify": "https://open.spotify.com/show/7Fla5ALwAxFXIDvGLcjkXA",
  "apple": "https://podcasts.apple.com/us/podcast/stories-by-spirit-old-tales-for-sleep/id6839889238",
- "amazon": "https://music.amazon.com/podcasts/45718d59-6934-49c5-9261-0bcc53e81bb3",
- "books": [
-  {
-   "name": "Read the tales",
-   "url": "https://storiesbyspiritai.github.io/tales/"
-  },
-  {
-   "name": "Free pages to print",
-   "url": "https://storiesbyspiritai.github.io/free.html"
-  }
- ]
+ "amazon": "https://music.amazon.com/podcasts/45718d59-6934-49c5-9261-0bcc53e81bb3"
 }

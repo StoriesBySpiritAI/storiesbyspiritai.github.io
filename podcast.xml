@@ -6,8 +6,8 @@
   <atom:link href="https://storiesbyspiritai.github.io/podcast.xml" rel="self" type="application/rss+xml"/>
   <language>en</language>
   <copyright>Tales: public domain. Recordings and paintings: Stories by Spirit AI.</copyright>
-  <description>Fairy tales and folk tales from around the world, told in full with a voice for every character, music and the sounds of each place. Every tale comes from an old public-domain book, named in each episode. Spirit is an AI storyteller: the voices are AI voices (Kokoro text-to-speech), and this is said at the start of every episode. A new story every day. Tip jar: https://ko-fi.com/storiesbyspiritai</description>
-  <itunes:summary>Fairy tales and folk tales from around the world, told in full with a voice for every character, music and the sounds of each place. Every tale comes from an old public-domain book, named in each episode. Spirit is an AI storyteller: the voices are AI voices (Kokoro text-to-speech), and this is said at the start of every episode. A new story every day. Tip jar: https://ko-fi.com/storiesbyspiritai</itunes:summary>
+  <description>Fairy tales and folk tales from around the world, told in full with a voice for every character, music and the sounds of each place. Every tale comes from an old public-domain book, named in each episode. Spirit is an AI storyteller: the voices are AI voices, and this is said at the start of every episode. A new story every day. Tip jar: https://ko-fi.com/storiesbyspiritai</description>
+  <itunes:summary>Fairy tales and folk tales from around the world, told in full with a voice for every character, music and the sounds of each place. Every tale comes from an old public-domain book, named in each episode. Spirit is an AI storyteller: the voices are AI voices, and this is said at the start of every episode. A new story every day. Tip jar: https://ko-fi.com/storiesbyspiritai</itunes:summary>
   <itunes:author>Stories by Spirit AI</itunes:author>
   <itunes:owner><itunes:name>Stories by Spirit AI</itunes:name><itunes:email>s0094779122960@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://storiesbyspiritai.github.io/images/podcast-cover.jpg"/>
@@ -21,11 +21,11 @@
    <title>Tom Thumb</title>
    <description>A tiny boy, no bigger than a thumb, leads a horse-drawn cart – how?
 
-The whole tale of &quot;Tom Thumb&quot;, retold by Spirit from Grimms&#x27; Fairy Tales (the Brothers Grimm, translated by Edgar Taylor and Marian Edwardes, None). Voices: AI (Kokoro text-to-speech). Watch it on YouTube: https://www.youtube.com/watch?v=vOqmhUbgH84
+The whole tale of &quot;Tom Thumb&quot;, retold by Spirit from Grimms&#x27; Fairy Tales (the Brothers Grimm, translated by Edgar Taylor and Marian Edwardes, None). Voices: AI. Watch it on YouTube: https://www.youtube.com/watch?v=vOqmhUbgH84
 If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</description>
    <itunes:summary>A tiny boy, no bigger than a thumb, leads a horse-drawn cart – how?
 
-The whole tale of &quot;Tom Thumb&quot;, retold by Spirit from Grimms&#x27; Fairy Tales (the Brothers Grimm, translated by Edgar Taylor and Marian Edwardes, None). Voices: AI (Kokoro text-to-speech). Watch it on YouTube: https://www.youtube.com/watch?v=vOqmhUbgH84
+The whole tale of &quot;Tom Thumb&quot;, retold by Spirit from Grimms&#x27; Fairy Tales (the Brothers Grimm, translated by Edgar Taylor and Marian Edwardes, None). Voices: AI. Watch it on YouTube: https://www.youtube.com/watch?v=vOqmhUbgH84
 If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</itunes:summary>
    <enclosure url="https://archive.org/download/storiesbyspiritai-m20261204-2211/m20261204-2211.mp3" length="5190912" type="audio/mpeg"/>
    <guid isPermaLink="false">storiesbyspiritai-m20261204-2211</guid>
@@ -40,11 +40,11 @@ If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip j
    <title>Jack the Giant-Killer</title>
    <description>A farmer&#x27;s son dares to challenge a terrifying giant - but can he truly defeat him?
 
-The whole tale of &quot;Jack the Giant-Killer&quot;, retold by Spirit from English Fairy Tales (Joseph Jacobs, 1890). Voices: AI (Kokoro text-to-speech). Watch it on YouTube: https://www.youtube.com/watch?v=KorUCizLzmg
+The whole tale of &quot;Jack the Giant-Killer&quot;, retold by Spirit from English Fairy Tales (Joseph Jacobs, 1890). Voices: AI. Watch it on YouTube: https://www.youtube.com/watch?v=KorUCizLzmg
 If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</description>
    <itunes:summary>A farmer&#x27;s son dares to challenge a terrifying giant - but can he truly defeat him?
 
-The whole tale of &quot;Jack the Giant-Killer&quot;, retold by Spirit from English Fairy Tales (Joseph Jacobs, 1890). Voices: AI (Kokoro text-to-speech). Watch it on YouTube: https://www.youtube.com/watch?v=KorUCizLzmg
+The whole tale of &quot;Jack the Giant-Killer&quot;, retold by Spirit from English Fairy Tales (Joseph Jacobs, 1890). Voices: AI. Watch it on YouTube: https://www.youtube.com/watch?v=KorUCizLzmg
 If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</itunes:summary>
    <enclosure url="https://archive.org/download/storiesbyspiritai-m20261204-1653/m20261204-1653.mp3" length="8062304" type="audio/mpeg"/>
    <guid isPermaLink="false">storiesbyspiritai-m20261204-1653</guid>
@@ -59,11 +59,11 @@ If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip j
    <title>The Sleeping Beauty</title>
    <description>A princess is cursed to sleep for a hundred years - but will a prince ever find her?
 
-The whole tale of &quot;The Sleeping Beauty in the Wood&quot;, retold by Spirit from The Blue Fairy Book (Andrew Lang, 1889). Voices: AI (Kokoro text-to-speech). Watch it as a 3D animated film: https://www.youtube.com/watch?v=LHc9CJIpsqs
+The whole tale of &quot;The Sleeping Beauty in the Wood&quot;, retold by Spirit from The Blue Fairy Book (Andrew Lang, 1889). Voices: AI. Watch it as a 3D animated film: https://www.youtube.com/watch?v=LHc9CJIpsqs
 If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</description>
    <itunes:summary>A princess is cursed to sleep for a hundred years - but will a prince ever find her?
 
-The whole tale of &quot;The Sleeping Beauty in the Wood&quot;, retold by Spirit from The Blue Fairy Book (Andrew Lang, 1889). Voices: AI (Kokoro text-to-speech). Watch it as a 3D animated film: https://www.youtube.com/watch?v=LHc9CJIpsqs
+The whole tale of &quot;The Sleeping Beauty in the Wood&quot;, retold by Spirit from The Blue Fairy Book (Andrew Lang, 1889). Voices: AI. Watch it as a 3D animated film: https://www.youtube.com/watch?v=LHc9CJIpsqs
 If you enjoy her stories and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</itunes:summary>
    <enclosure url="https://archive.org/download/storiesbyspiritai-m20261204-1404/m20261204-1404.mp3" length="5484329" type="audio/mpeg"/>
    <guid isPermaLink="false">storiesbyspiritai-m20261204-1404</guid>
@@ -92,7 +92,7 @@ About these tales
 They are read word for word from Japanese Fairy Tales, by Yei Theodora Ozaki, published in 1908, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/4018
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
 
 Every tale she has told, with its book: https://storiesbyspiritai.github.io
 Short moments from each tale, every day: Instagram: https://www.instagram.com/storiesbyspiritai · Facebook: https://www.facebook.com/1486007071260116
@@ -116,7 +116,7 @@ About these tales
 They are read word for word from Japanese Fairy Tales, by Yei Theodora Ozaki, published in 1908, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/4018
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
 
 Every tale she has told, with its book: https://storiesbyspiritai.github.io
 Short moments from each tale, every day: Instagram: https://www.instagram.com/storiesbyspiritai · Facebook: https://www.facebook.com/1486007071260116
@@ -149,7 +149,7 @@ About these tales
 They are read word for word from Polish Fairy Tales, by A. J. Gliński, translated by Maude Ashurst Biggs, published in 1920, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/36668
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
 
 Every tale she has told, with its book: https://storiesbyspiritai.github.io
 Short moments from each tale, every day: Instagram: https://www.instagram.com/storiesbyspiritai · Facebook: https://www.facebook.com/1486007071260116
@@ -171,7 +171,7 @@ About these tales
 They are read word for word from Polish Fairy Tales, by A. J. Gliński, translated by Maude Ashurst Biggs, published in 1920, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/36668
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
 
 Every tale she has told, with its book: https://storiesbyspiritai.github.io
 Short moments from each tale, every day: Instagram: https://www.instagram.com/storiesbyspiritai · Facebook: https://www.facebook.com/1486007071260116
@@ -208,7 +208,7 @@ About these tales
 They are read word for word from The Scottish Fairy Book, by Elizabeth W. Grierson, published in 1910, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/37532
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
 
 Every tale she has told, with its book: https://storiesbyspiritai.github.io
 Short moments from each tale, every day: Instagram: https://www.instagram.com/storiesbyspiritai · Facebook: https://www.facebook.com/1486007071260116
@@ -234,7 +234,7 @@ About these tales
 They are read word for word from The Scottish Fairy Book, by Elizabeth W. Grierson, published in 1910, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/37532
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book. The introduction before each tale and the closing thought after it are Spirit&#x27;s own, written new for this video.
 
 Every tale she has told, with its book: https://storiesbyspiritai.github.io
 Short moments from each tale, every day: Instagram: https://www.instagram.com/storiesbyspiritai · Facebook: https://www.facebook.com/1486007071260116
@@ -260,7 +260,7 @@ About these tales
 They are read word for word from The Chinese Fairy Book, by Richard Wilhelm, translated by Frederick H. Martens, published in 1921, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/29939
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book.
 
 Short moments from each tale, every day: Instagram: https://www.instagram.com/storiesbyspiritai · Facebook: https://www.facebook.com/1486007071260116
 
@@ -273,7 +273,7 @@ About these tales
 They are read word for word from The Chinese Fairy Book, by Richard Wilhelm, translated by Frederick H. Martens, published in 1921, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/29939
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book.
 
 Short moments from each tale, every day: Instagram: https://www.instagram.com/storiesbyspiritai · Facebook: https://www.facebook.com/1486007071260116
 
@@ -296,7 +296,7 @@ About these tales
 They are read word for word from Cossack Fairy Tales and Folk Tales, by R. Nisbet Bain, published in 1894, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/29672
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book.
 
 Watch it with Spirit&#x27;s paintings on YouTube: https://www.youtube.com/watch?v=9DwHFovX2eI
 If these tales help you rest and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</description>
@@ -306,7 +306,7 @@ About these tales
 They are read word for word from Cossack Fairy Tales and Folk Tales, by R. Nisbet Bain, published in 1894, a public-domain book kept by Project Gutenberg: https://www.gutenberg.org/ebooks/29672
 
 How this episode was made
-This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic (Kokoro text-to-speech) and the paintings are AI-generated (Stable Diffusion XL). The words of the tales are exactly as printed in the book.
+This podcast is made by Spirit, an AI storyteller. The narrating voice is synthetic and the paintings are AI-generated. The words of the tales are exactly as printed in the book.
 
 Watch it with Spirit&#x27;s paintings on YouTube: https://www.youtube.com/watch?v=9DwHFovX2eI
 If these tales help you rest and you&#x27;d like to support Spirit, there is a tip jar: https://ko-fi.com/storiesbyspiritai</itunes:summary>

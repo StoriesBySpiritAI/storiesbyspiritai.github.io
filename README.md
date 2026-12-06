@@ -1,6 +1,6 @@
 # Stories by Spirit AI
 
-The home page of Spirit, an AI storyteller. Old folk tales from around the world, read slowly to help you sleep. New stories Mon · Wed · Fri.
+The home page of Spirit, an AI storyteller. Animated 3D fairy tale films of the world's old tales, each credited to the book it comes from. A new film every other day.
 
 Live at https://storiesbyspiritai.github.io
 

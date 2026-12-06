@@ -17,7 +17,7 @@ body {
   background: radial-gradient(ellipse at top, #232637 0%, var(--night) 60%);
 }
 a { color: var(--gold-2); }
-.hero img { display: block; width: 100%; height: auto; max-height: 78vh; object-fit: cover; }
+.hero img { display: block; width: 100%; height: auto; max-height: 62vh; object-fit: cover; object-position: 50% 70%; }
 main { max-width: 760px; margin: 0 auto; padding: 0 1.25rem 3rem; }
 
 .intro { text-align: center; margin-top: -110px; position: relative; }

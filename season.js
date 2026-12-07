@@ -10,9 +10,9 @@
   if (q) s = q[1];
   var looks = {
     christmas: {night: "#101a26", night2: "#182534", glow: "#24364a", gold: "#e3c078", gold2: "#f6dc9c", shape: "snow", n: 26,
-                note: "A winter of fairy tale films."},
+                note: "A winter of fairy tales: a new story every day."},
     winter:    {night: "#111925", night2: "#192331", glow: "#223246", gold: "#d9b36a", gold2: "#f0cf8a", shape: "snow", n: 18,
-                note: "Winter fairy tale films."},
+                note: "Winter fairy tales, a new one every day."},
     spring:    {night: "#141a1c", night2: "#1b2426", glow: "#24322f", gold: "#d9b36a", gold2: "#f0cf8a", shape: "petal", n: 10, note: ""},
     summer:    {night: "#15151f", night2: "#1d1d2b", glow: "#262338", gold: "#dfb866", gold2: "#f3d48c", shape: "firefly", n: 12, note: ""},
     autumn:    {night: "#1a1614", night2: "#241d19", glow: "#33261d", gold: "#dda85c", gold2: "#f0c684", shape: "leaf", n: 10, note: ""}

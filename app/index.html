@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stories by Spirit</title>
+<meta name="description" content="Spirit's fairy tale films, each a whole story from beginning to end.">
+<meta name="theme-color" content="#14161f">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Spirit">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <img src="../images/spirit.jpg" alt="" width="44" height="44">
+  <div><h1>Stories by Spirit</h1><p>Whole fairy tales, beginning to end</p></div>
+</header>
+
+<div class="install" id="install" hidden>
+  <p id="install-text">Keep Spirit on your home screen.</p>
+  <button type="button" id="install-btn" hidden>Add to home screen</button>
+  <button type="button" class="x" id="install-close" aria-label="Close">×</button>
+</div>
+
+<main>
+  <section>
+    <h2>Films</h2>
+    <div class="grid" id="films"><p class="quiet">Loading her films…</p></div>
+  </section>
+  <section id="tales-box" hidden>
+    <h2>Bedtime tales</h2>
+    <div class="grid" id="tales"></div>
+  </section>
+  <p class="more"><a href="https://www.youtube.com/@StoriesbySpiritAI/videos" target="_blank" rel="noopener">All her stories on YouTube</a></p>
+</main>
+
+<div class="player" id="player" hidden>
+  <div class="bar">
+    <button type="button" id="player-close" aria-label="Back">‹ Back</button>
+    <span id="player-title"></span>
+  </div>
+  <div class="frame"><iframe id="player-frame" title="Film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  <p class="yt"><a id="player-yt" target="_blank" rel="noopener">Open in YouTube</a></p>
+</div>
+
+<footer>Spirit is an AI storyteller. The tales are traditional, from public-domain books.<br>
+  <a href="../">Her website</a> · <a href="../privacy.html">Privacy</a></footer>
+<script src="app.js"></script>
+</body>
+</html>

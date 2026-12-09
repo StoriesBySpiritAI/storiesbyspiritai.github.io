@@ -9,9 +9,13 @@
   function card(s, meta) {
     const b = document.createElement("button");
     b.type = "button"; b.className = "film";
-    const pic = document.createElement("span"); pic.className = "pic"; pic.style.display = "block";
+    const pic = document.createElement("span"); pic.className = "pic";
     const img = document.createElement("img");
-    img.src = "https://i.ytimg.com/vi/" + s.video_id + "/hqdefault.jpg"; img.alt = ""; img.loading = "lazy";
+    img.src = "https://i.ytimg.com/vi/" + s.video_id + "/mqdefault.jpg"; img.alt = "";
+    /* a film taken down or made private on YouTube has only YouTube's small grey stand-in picture: leave it out */
+    const gone = () => { const box = b.parentNode; b.remove(); if (box && !box.children.length) box.dispatchEvent(new Event("empty")); };
+    img.addEventListener("load", () => { if (img.naturalWidth <= 120) gone(); });
+    img.addEventListener("error", gone);
     pic.append(img);
     const t = document.createElement("span"); t.className = "t"; t.textContent = s.title;
     const m = document.createElement("span"); m.className = "m"; m.textContent = meta;
@@ -35,6 +39,8 @@
   shelf("movies.json", "films", s => s.full === true, s => s.date ? when(s.date) : "").then(n => {
     if (!n) $("films").innerHTML = '<p class="quiet">Her films will appear here.</p>';
   });
+  $("films").addEventListener("empty", () => { $("films").innerHTML = '<p class="quiet">Her films will appear here.</p>'; });
+  $("tales").addEventListener("empty", () => { $("tales-box").hidden = true; });
   shelf("stories.json", "tales", () => true, s => [s.place, s.date && when(s.date)].filter(Boolean).join(" · ")).then(n => {
     if (n) $("tales-box").hidden = false;
   });

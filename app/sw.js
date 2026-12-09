@@ -1,6 +1,6 @@
 /* Spirit's phone app: keeps the app's own page and pictures so it opens fast, and always asks the website first
    for the list of films, so new films appear on their own. */
-const SHELL = "spirit-app-v1";
+const SHELL = "spirit-app-v2";
 const FILES = ["./", "app.css", "app.js", "manifest.webmanifest", "icon-192.png", "apple-touch-icon.png", "../images/spirit.jpg"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener("activate", e => {

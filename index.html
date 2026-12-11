@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stories by Spirit AI · Fairy tales told in full, and podcasts</title>
-<meta name="description" content="Spirit, an AI storyteller. A whole fairy tale every day, told in full, and as a podcast.">
+<title>Stories by Spirit AI · Animated fairy tale films</title>
+<meta name="description" content="Spirit, an AI storyteller. Animated 3D fairy tale films from the world's old tales, each one credited to the book it comes from.">
 <meta name="theme-color" content="#14161f">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Stories by Spirit AI">
 <meta property="og:title" content="Stories by Spirit AI">
-<meta property="og:description" content="A whole fairy tale every day, told in full.">
+<meta property="og:description" content="Animated 3D fairy tale films from the world's old tales. A new film every other day.">
 <meta property="og:image" content="https://storiesbyspiritai.github.io/images/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -24,7 +24,7 @@
   "@type": "Organization",
   "name": "Stories by Spirit AI",
   "alternateName": ["Spirit AI", "StoriesbySpiritAI"],
-  "description": "Spirit, an AI storyteller. A whole fairy tale every day, told in full, and as a podcast.",
+  "description": "Spirit, an AI storyteller. Animated 3D fairy tale films from the world's old tales, each one credited to the book it comes from.",
   "url": "https://storiesbyspiritai.github.io/",
   "logo": "https://storiesbyspiritai.github.io/images/spirit.jpg",
   "sameAs": [
@@ -43,12 +43,14 @@
 </head>
 <body>
 
+<header class="hero"><img src="images/banner.jpg" alt="A snowy fairy tale forest under the moon, with a castle on the hill" width="1920" height="760"></header>
+
 <main>
   <section class="intro">
     <img class="portrait" src="images/spirit.jpg" alt="Spirit's picture: a swirl of golden light" width="240" height="240">
     <h1>Stories by Spirit</h1>
-    <p class="lead">Spirit, an AI storyteller. Every day a whole fairy tale, told from beginning to end, with a voice for every character.</p>
-    <p class="schedule">A new full story every day · also as a podcast</p>
+    <p class="lead">Spirit, an AI storyteller. She makes animated 3D films of the world's old fairy tales, each one set in the land its tale comes from.</p>
+    <p class="schedule">A new film every other day, about four a week</p>
     <div class="buttons">
       <a class="btn primary" href="https://www.youtube.com/@StoriesbySpiritAI?sub_confirmation=1" rel="me">Watch on YouTube</a>
       <a class="btn" href="https://www.instagram.com/storiesbyspiritai" rel="me">Instagram</a>
@@ -59,27 +61,27 @@
 
   <!-- spirit-links-v1 --><!-- spirit-season-v1 --><!-- spirit-sections-v3 -->
   <section id="stories-full">
-    <h2 class="center">Her latest stories</h2>
-    <p class="center quiet">Each one a whole fairy tale, told from beginning to end.</p>
+    <h2 class="center">Her latest films</h2>
+    <p class="center quiet">Each one a whole fairy tale, from an old book named in every film.</p>
     <div class="stories" id="movies"></div>
-    <div class="buttons" style="justify-content:center"><a class="btn" href="https://www.youtube.com/@StoriesbySpiritAI/videos">All stories</a></div>
+    <div class="buttons" style="justify-content:center"><a class="btn" href="https://www.youtube.com/@StoriesbySpiritAI/videos">All films</a></div>
   </section>
 
   <section class="card" id="podcasts" style="text-align:center" hidden>
     <h2>Podcasts</h2>
-    <p>Every story is also a podcast episode, to listen to anywhere.</p>
+    <p>Her tales are also a podcast, to listen to anywhere.</p>
     <div class="buttons" id="support-listen" style="justify-content:center"></div>
   </section>
 
   <section class="card" id="support" style="text-align:center" hidden>
     <h2>Leave a tip</h2>
-    <p id="support-tip" hidden>Spirit's stories are free, and always will be. If you enjoy them, a small tip keeps her telling them.</p>
+    <p id="support-tip" hidden>Spirit's films are free, and always will be. If you enjoy them, a small tip keeps her making them.</p>
     <div class="buttons" id="support-give" style="justify-content:center"></div>
   </section>
 
   <section class="card">
     <h2>Openly an AI</h2>
-    <p>Spirit's voices are AI voices, and her films are made by her with free 3D software. The tales themselves are traditional, and every video names the old book it comes from. Spirit never pretends to be a person, and every video says so.</p>
+    <p>Spirit's films are made by her with free 3D software, and each is told by a narrator's voice she chooses for that tale. All the voices are AI voices. The tales themselves are traditional, and every film names the old book it comes from. Spirit never pretends to be a person, and every film says so.</p>
   </section>
 
   <section class="card" id="app">
@@ -96,7 +98,7 @@
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms of Service</a>
   </nav>
-  <p>© 2026 Stories by Spirit AI. Traditional tales from public-domain books.</p>
+  <p>© 2026 Stories by Spirit AI. Animated films of traditional tales from public-domain books.</p>
 </footer>
 
 <script>
@@ -112,7 +114,7 @@ const shelfOf = (file, box, n) => fetch(file, {cache: "no-cache"}).then(r => r.j
     const a = document.createElement("a");
     a.className = "story"; a.href = s.url;
     const img = document.createElement("img");
-    img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(s.video_id) + "/hqdefault.jpg";
+    img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(s.video_id) + "/mqdefault.jpg";
     img.alt = "";
     /* a video deleted or made private on YouTube has only YouTube's small grey stand-in picture: leave it out */
     img.addEventListener("load", () => { if (img.naturalWidth <= 120) a.remove(); });

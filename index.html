@@ -102,7 +102,10 @@
 <script>
 const shelfOf = (file, box, n) => fetch(file, {cache: "no-cache"}).then(r => r.json()).then(list => {
   if (!Array.isArray(list)) return;
-  list = list.filter(s => s.full);                 /* her full stories only */
+  const seen = new Set();                          /* her full films only, each once, never a Short */
+  list = list.filter(s => s && s.full === true && /^[A-Za-z0-9_-]{6,20}$/.test(s.video_id || "") &&
+    !/\/shorts\//.test(s.url || "") && !seen.has(s.video_id) && seen.add(s.video_id));
+  list.sort((x, y) => (y.date || "").localeCompare(x.date || ""));
   if (!list.length) return;
   const el = document.getElementById(box);
   for (const s of list.slice(0, n)) {
@@ -110,7 +113,10 @@ const shelfOf = (file, box, n) => fetch(file, {cache: "no-cache"}).then(r => r.j
     a.className = "story"; a.href = s.url;
     const img = document.createElement("img");
     img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(s.video_id) + "/hqdefault.jpg";
-    img.alt = ""; img.loading = "lazy";
+    img.alt = "";
+    /* a video deleted or made private on YouTube has only YouTube's small grey stand-in picture: leave it out */
+    img.addEventListener("load", () => { if (img.naturalWidth <= 120) a.remove(); });
+    img.addEventListener("error", () => a.remove());
     const t = document.createElement("span"); t.className = "story-title"; t.textContent = s.title;
     const m = document.createElement("span"); m.className = "story-meta";
     m.textContent = [s.place, new Date(s.date + "T12:00:00Z").toLocaleDateString(undefined, {day: "numeric", month: "short", year: "numeric"})].filter(Boolean).join(" · ");
